@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "6907209ac35e218baa4e1620",
+    "studentId": "0001",
+    "firstName": "sudarshan",
+    "lastName": "kale",
+    "fullName": "sudarshan kale",
+    "dob": "2003-05-18T00:00:00.000Z",
+    "gender": "Male",
+    "email": "kalesudarshan146@gmail.com",
+    "mobile": "9322552352",
+    "alternateMobile": "9322552352",
+    "addressLine1": "At post Manori, Tal-Rahuri, District-Ahmednagar, Pincode- 413705",
+    "addressLine2": "",
+    "city": "AHMED NAGAR",
+    "state": "MAHARASHTRA",
+    "country": "India",
+    "pin": "413705",
+    "course": "BE",
+    "batch": "1st",
+    "enrollmentDate": "2025-11-02T00:00:00.000Z",
+    "rollNumber": "27895343",
+    "guardianName": "shankar",
+    "emergencyContactName": "9022319801",
+    "emergencyContactNumber": "9322552352",
+    "guardianEmail": "kalesudarshan146@gmail.com",
+    "bloodGroup": "B+",
+    "skills": [],
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi"
+    ],
+    "previousEducation": "12th",
+    "percentage": 78,
+    "hobbies": "na",
+    "socialLinks": {
+      "linkedIn": "https://www.linkedin.com/in/sudarshan-kale-7a99951a3",
+      "github": "https://www.linkedin.com/in/sudarshan-kale-7a99951a3/",
+      "portfolio": "https://www.linkedin.com/in/sudarshan-kale-7a99951a3/"
+    },
+    "photoFilename": "1762074778729-108212157.png",
+    "createdAt": "2025-11-02T09:12:58.931Z",
+    "updatedAt": "2025-11-02T09:12:58.931Z",
+    "__v": 0
+  }
+]
